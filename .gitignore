@@ -1,0 +1,7 @@
+# Large model files - download separately
+models/*.shard*
+models/*-shard*
+
+# Keep manifest files for reference
+!models/*.json
+!models/*manifest*
